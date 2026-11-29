@@ -37,6 +37,64 @@ export interface RegistryStore {
  */
 export const STORE_REGISTRY: RegistryStore[] = [
   {
+    id: 99460,
+    name: "Desktronic PL",
+    slug: "desktronic-pl",
+    aliases: ["desktronicpl", "desktronic-poland", "desktronic-kod-rabatowy"],
+    website: "https://desktronic.pl/",
+    affiliate_url: "https://app.linkscircle.com/track?linkmid=48975857&linkaffid=96610225",
+    logo: "/logos/desktronic-pl.png",
+    country: "GLOBAL",
+    description: "Oficjalne kody rabatowe i promocje Desktronic Polska. Ergonomiczne biurka z elektryczną regulacją wysokości HomePro i HomeOne oraz fotele biurowe z darmową dostawą w Polsce.",
+    coupons: [
+      {
+        id: "dtpl-reg-1",
+        code: "DESKDEAL",
+        is_auto_applied: false,
+        discount: "20% OFF",
+        title: "20% Off Kod Rabatowy na Biurka i Fotele Desktronic",
+        description: "Zweryfikowany kod rabatowy 20% na biurka regulowane i akcesoria.",
+        is_verified: true,
+        expiry_date: "Dec 31, 2026",
+        affiliate_url: "https://app.linkscircle.com/track?linkmid=48975857&linkaffid=96610225"
+      },
+      {
+        id: "dtpl-reg-2",
+        code: "",
+        is_auto_applied: true,
+        discount: "600 ZŁ OFF",
+        title: "Do 600 zł Rabatu na Zestawy Biurek HomePro i HomeOne",
+        description: "Automatyczna zniżka do 600 zł na zestawy biurek elektrycznych.",
+        is_verified: true,
+        expiry_date: "Dec 31, 2026",
+        affiliate_url: "https://app.linkscircle.com/track?linkmid=48975857&linkaffid=96610225"
+      },
+      {
+        id: "dtpl-reg-3",
+        code: "",
+        is_auto_applied: true,
+        discount: "10% OFF",
+        title: "10% Rabatu na Pierwsze Zamówienie z Newsletterem",
+        description: "Odbierz 10% zniżki na pierwsze zamówienie w Desktronic PL.",
+        is_verified: true,
+        expiry_date: "Dec 31, 2026",
+        affiliate_url: "https://app.linkscircle.com/track?linkmid=48975857&linkaffid=96610225"
+      },
+      {
+        id: "dtpl-reg-4",
+        code: "",
+        is_auto_applied: true,
+        discount: "FREE SHIP",
+        title: "Darmowa Dostawa Kurierem w Całej Polsce",
+        description: "Bezpłatna wysyłka kurierska na wszystkie zamówienia w Polsce.",
+        is_verified: true,
+        expiry_date: "Dec 31, 2026",
+        affiliate_url: "https://app.linkscircle.com/track?linkmid=48975857&linkaffid=96610225"
+      }
+    ]
+  },
+
+  {
     id: 99452,
     name: "SunGoldPower",
     slug: "sungoldpower",
