@@ -848,8 +848,8 @@ const nextConfig: NextConfig = {
       },
       {
         source: "/go/sungoldpower",
-        destination: "https://connectadtrack.com/?s=cpa&u=ceisna8bjodc5606cmdomnp2q8bf1f346w9t9racuvlvn48j4jw&url=https%3A%2F%2Fsungoldpower.com",
-        permanent: true,
+        destination: "https://app.linkscircle.com/track?linkmid=95188867&linkaffid=96610225",
+        permanent: false,
       },
       {
         source: "/go/sculpfun",
